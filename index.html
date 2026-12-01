@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Mente Sana: sitio educativo y accesible para adolescentes sobre emociones, bienestar, autocuidado y búsqueda de apoyo.">
+  <meta name="theme-color" content="#6dbe7c">
+  <meta name="color-scheme" content="light">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+
+  <title>Mente Sana 3.1 | Tu bienestar importa</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon-512.png" type="image/png">
+  <script src="script.js" defer></script>
+  <script src="accessibility.js" defer></script>
+</head>
+
+<body>
+
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <div class="a11y-status" id="accessibilityStatus" role="status" aria-live="polite"></div>
+
+  <!-- =====================================
+       ENCABEZADO Y MENÚ DE NAVEGACIÓN
+  ====================================== -->
+
+  <header class="topbar">
+
+    <a class="brand" href="#inicio">
+      <span class="brand-mark">M</span>
+      <span>mente<span class="brand-accent">sana</span></span>
+    </a>
+
+    <button
+      class="accessibility-toggle"
+      id="accessibilityToggle"
+      aria-controls="accessibilityPanel"
+      aria-expanded="false"
+      aria-label="Abrir opciones de accesibilidad"
+      type="button">♿</button>
+
+    <button
+      class="menu-toggle"
+      id="menuToggle"
+      aria-label="Abrir menú"
+      aria-expanded="false"
+      type="button">
+      ☰
+    </button>
+
+    <nav id="mainNav" class="nav">
+      <a href="#inicio">Inicio</a>
+      <a href="#chat">Chat</a>
+      <a href="#aprende">Aprende</a>
+      <a href="#autocuidado">Autocuidado</a>
+      <a href="#diarioEmocional">Diario emocional</a>
+      <a href="#ayuda">Encuentra ayuda</a>
+    </nav>
+
+  </header>
+
+
+  <aside class="accessibility-panel" id="accessibilityPanel" aria-labelledby="accessibilityTitle" hidden>
+    <div class="accessibility-panel-head">
+      <div>
+        <span class="eyebrow">PERSONALIZA TU EXPERIENCIA</span>
+        <h2 id="accessibilityTitle">Accesibilidad</h2>
+      </div>
+      <button class="accessibility-close" id="accessibilityClose" type="button" aria-label="Cerrar opciones de accesibilidad">×</button>
+    </div>
+    <p class="accessibility-intro">Elige las opciones que te ayuden a navegar, leer y usar Mente Sana con mayor comodidad.</p>
+    <div class="accessibility-options">
+      <label><input type="checkbox" id="a11yLargeText"> <span><b>Texto grande</b><small>Aumenta el tamaño del texto.</small></span></label>
+      <label><input type="checkbox" id="a11yHighContrast"> <span><b>Alto contraste</b><small>Refuerza la diferencia entre texto y fondo.</small></span></label>
+      <label><input type="checkbox" id="a11ySpacing"> <span><b>Mayor espaciado</b><small>Amplía el espacio entre líneas y palabras.</small></span></label>
+      <label><input type="checkbox" id="a11yMotion"> <span><b>Reducir movimiento</b><small>Reduce animaciones y transiciones.</small></span></label>
+      <label><input type="checkbox" id="a11yFocus"> <span><b>Enfoque visible</b><small>Resalta claramente el elemento seleccionado con teclado.</small></span></label>
+    </div>
+    <button class="a11y-reset" id="a11yReset" type="button">Restablecer opciones</button>
+  </aside>
+
+  <main id="contenido-principal">
+
+    <!-- =====================================
+         PORTADA
+    ====================================== -->
+
+    <section class="hero section" id="inicio">
+
+      <div>
+
+        <span class="eyebrow">
+          UN ESPACIO PARA APRENDER Y ORIENTARTE
+        </span>
+
+        <h1>
+          Tu bienestar<br>
+          <span>también importa.</span>
+        </h1>
+
+        <p class="hero-text">
+          Explora tus emociones, aprende sobre salud mental
+          y encuentra orientación para dar el siguiente paso.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button primary" href="#chat">
+            Conocer el chat →
+          </a>
+
+          <a class="button secondary" href="#aprende">
+            Explorar recursos
+          </a>
+        </div>
+
+        <p class="small-note">
+          No necesitas tener todas las respuestas para empezar.
+        </p>
+
+      </div>
+
+      <div class="hero-art">
+
+        <div class="hero-glow"></div>
+
+        <img
+          class="hero-puppy"
+          src="perrito.png"
+          alt="Perrito mascota de Mente Sana">
+
+        <div class="puppy-message">
+          ♥ ¡Estoy aquí para acompañarte!
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =====================================
+         INTRODUCCIÓN
+    ====================================== -->
+
+    <section class="intro-strip">
+
+      <div>
+        <b>Un lugar para aprender.</b>
+        <span>Información clara y sencilla.</span>
+      </div>
+
+      <div>
+        <b>Un espacio para reflexionar.</b>
+        <span>Reconoce lo que sientes.</span>
+      </div>
+
+      <div>
+        <b>Un puente hacia la ayuda.</b>
+        <span>No tienes que resolverlo todo a solas.</span>
+      </div>
+
+    </section>
+
+
+    <!-- =====================================
+         CHAT EDUCATIVO
+    ====================================== -->
+
+    <section class="section" id="chat">
+
+      <div class="section-heading">
+
+        <span class="eyebrow">ASISTENTE EDUCATIVO</span>
+
+        <h2>¿Por dónde te gustaría comenzar?</h2>
+
+        <p>
+          Este prototipo utiliza respuestas programadas.
+          No realiza diagnósticos ni sustituye atención profesional.
+        </p>
+
+      </div>
+
+
+      <div class="chat-layout">
+
+        <div class="chat-options" id="chatOptions">
+
+          <button class="topic-option selected" data-topic="emociones" type="button">
+            ♡
+            <span>
+              <b>Mis emociones</b>
+              <small>Quiero entender lo que siento</small>
+            </span>
+          </button>
+
+          <button class="topic-option" data-topic="estres" type="button">
+            ☁
+            <span>
+              <b>Estrés escolar</b>
+              <small>Hay muchas cosas por hacer</small>
+            </span>
+          </button>
+
+          <button class="topic-option" data-topic="amistad" type="button">
+            ✿
+            <span>
+              <b>Amistades</b>
+              <small>Quiero hablar de una relación</small>
+            </span>
+          </button>
+
+          <button class="topic-option" data-topic="ayuda" type="button">
+            ♡
+            <span>
+              <b>Buscar ayuda</b>
+              <small>No sé con quién hablar</small>
+            </span>
+          </button>
+
+        </div>
+
+
+        <div class="chat-panel">
+
+          <div class="chat-top">
+            <b>Mente Sana</b>
+            <small>· Asistente educativo</small>
+          </div>
+
+          <div class="messages" id="messages" role="log" aria-live="polite" aria-relevant="additions text" aria-label="Conversación con Mente Sana">
+
+            <div class="message bot-message">
+              ¡Hola! Este es un espacio educativo para explorar lo que sientes.
+              ¿Sobre qué te gustaría conversar?
+            </div>
+
+          </div>
+
+
+          <div class="quick-replies" id="quickReplies">
+
+            <button type="button" data-reply="Quiero reconocer mis emociones.">
+              Reconocer emociones
+            </button>
+
+            <button type="button" data-reply="Me siento con estrés por la escuela.">
+              Estrés escolar
+            </button>
+
+            <button type="button" data-reply="Quiero saber cómo puedo buscar ayuda.">
+              Buscar ayuda
+            </button>
+
+          </div>
+
+
+          <form class="chat-input" id="chatForm" aria-label="Enviar mensaje al asistente educativo">
+
+            <label class="sr-only" for="messageInput">
+              Escribe tu mensaje
+            </label>
+
+            <input
+              id="messageInput"
+              aria-describedby="chatHelp"
+              type="text"
+              placeholder="Escribe aquí..."
+              autocomplete="off"
+              required>
+
+            <button type="submit" aria-label="Enviar">
+              ➤
+            </button>
+
+          </form>
+
+
+          <p class="chat-disclaimer" id="chatHelp">
+            Si tú o alguien más está en peligro inmediato, llama al 911.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+<!-- =====================================
+     APRENDE SOBRE BIENESTAR EMOCIONAL
+====================================== -->
+
+<section class="section resources-section" id="aprende">
+
+  <div class="section-heading">
+    <span class="eyebrow">TU ESPACIO PARA APRENDER</span>
+
+    <h2>Conócete, compréndete y cuídate.</h2>
+
+    <p>
+      Aprende sobre tus emociones, descubre cómo influyen
+      en tu vida y conoce pequeñas acciones que pueden
+      ayudarte a cuidar tu bienestar.
+    </p>
+  </div>
+
+  <div class="learn-intro">
+    <div class="learn-intro-text">
+      <span class="learn-tag">MENTE SANA · GUÍA EDUCATIVA</span>
+      <h3>Conocer lo que sentimos también es importante.</h3>
+      <p>
+        Las emociones forman parte de nuestra vida.
+        Algunas nos hacen sentir bien y otras pueden
+        resultar difíciles, pero todas merecen atención.
+        Aprender a reconocerlas es un primer paso para
+        comprendernos mejor.
+      </p>
+    </div>
+
+    <div class="learn-intro-art">
+      <img
+        src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=700"
+        alt="Paisaje tranquilo al amanecer">
+    </div>
+  </div>
+
+  <div class="learn-subheading">
+    <span class="eyebrow">EXPLORA LOS TEMAS</span>
+    <h3>¿Qué te gustaría aprender hoy?</h3>
+    <p>Selecciona una tarjeta para descubrir más información.</p>
+  </div>
+
+  <div class="resource-grid learn-grid">
+
+    <article class="resource-card learn-card">
+      <div class="learn-image">
+        <img
+          src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=600"
+          alt="Persona disfrutando un momento tranquilo">
+        <span>♡</span>
+      </div>
+      <div class="learn-card-content">
+        <span class="learn-category">AUTOCONOCIMIENTO</span>
+        <h3>Reconocer emociones</h3>
+        <p>
+          Descubre qué son las emociones, cómo identificarlas
+          y por qué es importante expresar lo que sentimos.
+        </p>
+        <button data-learn="emociones" type="button">
+          Explorar tema →
+        </button>
+      </div>
+    </article>
+
+    <article class="resource-card learn-card">
+      <div class="learn-image">
+        <img
+          src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=600"
+          alt="Persona realizando una actividad de relajación">
+        <span>☁</span>
+      </div>
+      <div class="learn-card-content">
+        <span class="learn-category">BIENESTAR EMOCIONAL</span>
+        <h3>Ansiedad</h3>
+        <p>
+          Conoce qué es la ansiedad, cómo puede manifestarse
+          y por qué es importante buscar apoyo cuando lo necesitas.
+        </p>
+        <button data-learn="ansiedad" type="button">
+          Explorar tema →
+        </button>
+      </div>
+    </article>
+
+    <article class="resource-card learn-card">
+      <div class="learn-image">
+        <img
+          src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=600"
+          alt="Cuaderno y materiales para estudiar">
+        <span>✎</span>
+      </div>
+      <div class="learn-card-content">
+        <span class="learn-category">ENTORNO ESCOLAR</span>
+        <h3>Estrés escolar</h3>
+        <p>
+          Aprende a reconocer la presión académica y descubre
+          estrategias para organizar tus actividades.
+        </p>
+        <button data-learn="estres" type="button">
+          Explorar tema →
+        </button>
+      </div>
+    </article>
+
+    <article class="resource-card learn-card">
+      <div class="learn-image">
+        <img
+          src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=600"
+          alt="Paisaje natural y tranquilo">
+        <span>☀</span>
+      </div>
+      <div class="learn-card-content">
+        <span class="learn-category">EMOCIONES</span>
+        <h3>Tristeza</h3>
+        <p>
+          Comprende esta emoción, reconoce cómo puede sentirse
+          y aprende por qué hablar de ella puede ayudar.
+        </p>
+        <button data-learn="tristeza" type="button">
+          Explorar tema →
+        </button>
+      </div>
+    </article>
+
+    <article class="resource-card learn-card">
+      <div class="learn-image">
+        <img
+          src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=600"
+          alt="Grupo de amigos compartiendo un momento">
+        <span>✿</span>
+      </div>
+      <div class="learn-card-content">
+        <span class="learn-category">FACTOR SOCIAL</span>
+        <h3>Amistades y relaciones</h3>
+        <p>
+          Reflexiona sobre la amistad, la comunicación,
+          los límites personales y la presión social.
+        </p>
+        <button data-learn="amistad" type="button">
+          Explorar tema →
+        </button>
+      </div>
+    </article>
+
+    <article class="resource-card learn-card">
+      <div class="learn-image">
+        <img
+          src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=600"
+          alt="Espacio de trabajo organizado">
+        <span>✧</span>
+      </div>
+      <div class="learn-card-content">
+        <span class="learn-category">AUTOCONOCIMIENTO</span>
+        <h3>Autoestima</h3>
+        <p>
+          Aprende a valorar tus cualidades, reconocer tus
+          capacidades y tratarte con respeto.
+        </p>
+        <button data-learn="autoestima" type="button">
+          Explorar tema →
+        </button>
+      </div>
+    </article>
+
+    <article class="resource-card learn-card">
+      <div class="learn-image">
+        <img
+          src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=600"
+          alt="Habitación acogedora para descansar">
+        <span>☾</span>
+      </div>
+      <div class="learn-card-content">
+        <span class="learn-category">AUTOCUIDADO</span>
+        <h3>Sueño y descanso</h3>
+        <p>
+          Descubre cómo descansar adecuadamente puede influir
+          en tu energía, concentración y estado de ánimo.
+        </p>
+        <button data-learn="sueno" type="button">
+          Explorar tema →
+        </button>
+      </div>
+    </article>
+
+    <article class="resource-card learn-card">
+      <div class="learn-image">
+        <img
+          src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=600"
+          alt="Persona sonriendo">
+        <span>🌱</span>
+      </div>
+      <div class="learn-card-content">
+        <span class="learn-category">CUIDADO PERSONAL</span>
+        <h3>Autocuidado</h3>
+        <p>
+          Conoce hábitos sencillos para cuidar tu cuerpo,
+          tus emociones y tu bienestar todos los días.
+        </p>
+        <button data-learn="autocuidado" type="button">
+          Explorar tema →
+        </button>
+      </div>
+    </article>
+
+    <article class="resource-card learn-card">
+      <div class="learn-image">
+        <img
+          src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=600"
+          alt="Personas conversando y colaborando">
+        <span>♡</span>
+      </div>
+      <div class="learn-card-content">
+        <span class="learn-category">RED DE APOYO</span>
+        <h3>Aprender a pedir ayuda</h3>
+        <p>
+          Identifica cuándo necesitas apoyo y descubre
+          con quién puedes hablar sobre lo que te sucede.
+        </p>
+        <button data-learn="ayuda" type="button">
+          Explorar tema →
+        </button>
+      </div>
+    </article>
+
+  </div>
+
+  <div class="learn-message">
+    <div class="learn-message-icon">💚</div>
+    <div>
+      <h3>Recuerda: no tienes que poder con todo.</h3>
+      <p>
+        Hablar de lo que sientes, descansar y pedir apoyo
+        son acciones importantes para cuidar tu bienestar.
+        Cada persona tiene su propio proceso.
+      </p>
+    </div>
+  </div>
+
+  <div class="learning-detail" id="learningDetail" hidden></div>
+
+</section>
+
+    <!-- =====================================
+         PAUSA DE AUTOCUIDADO
+    ====================================== -->
+
+    <section class="section selfcare-section" id="autocuidado">
+
+      <div>
+
+        <span class="eyebrow">UN MOMENTO PARA TI</span>
+
+        <h2>Haz una pausa de 30 segundos</h2>
+
+        <p>
+          Respira suavemente, sin forzar.
+          Si te resulta incómodo, puedes detenerte.
+        </p>
+
+        <button
+          class="button primary"
+          id="pauseButton"
+          type="button">
+          Comenzar pausa
+        </button>
+
+        <p id="pauseStatus" aria-live="polite">
+          Cuando quieras, puedes comenzar.
+        </p>
+
+      </div>
+
+
+      <div class="breathing-visual">
+
+        <div class="breath-circle" id="breathCircle">
+          <span id="breathText">PAUSA</span>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =====================================
+         DIARIO EMOCIONAL
+    ====================================== -->
+
+    <section class="section diary-section" id="diarioEmocional">
+
+      <div class="diary-shell">
+
+        <div class="diary-heading">
+
+          <span class="eyebrow">DIARIO EMOCIONAL</span>
+
+          <h2>Un momento para reconocer lo que sientes</h2>
+
+          <p>
+            No hay emociones incorrectas.
+            Explora cómo te sientes a tu propio ritmo.
+          </p>
+
+        </div>
+
+        <div class="diary-stage" id="diaryStage"></div>
+
+        <p class="diary-privacy">
+          Tus reflexiones se guardan localmente en este navegador y dispositivo.
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <!-- =====================================
+         ENCUENTRA AYUDA
+    ====================================== -->
+
+    <section class="help-section" id="ayuda">
+
+      <div>
+
+        <span class="eyebrow">NO TIENES QUE HACERLO A SOLAS</span>
+
+        <h2>
+          Buscar apoyo también es una forma de cuidarte.
+        </h2>
+
+        <p>
+          Acércate a una persona adulta de confianza,
+          orientador escolar o profesional de salud mental.
+          Si existe peligro inmediato en México, llama al 911
+          o acude a urgencias.
+        </p>
+
+        <a
+          class="button secondary"
+          href="https://www.gob.mx/lineadelavida"
+          target="_blank"
+          rel="noopener">
+          Línea de la Vida
+        </a>
+
+        <a class="button outline" href="tel:911">
+          Llamar al 911
+        </a>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <noscript>
+    <div class="noscript-notice">Mente Sana necesita JavaScript activado para utilizar el chat, el diario emocional y algunas herramientas interactivas.</div>
+  </noscript>
+
+  <!-- =====================================
+       PIE DE PÁGINA
+  ====================================== -->
+
+  <footer class="footer">
+
+    <b>mente sana</b>
+
+    <p>
+      Un espacio educativo para aprender sobre bienestar emocional.
+    </p>
+
+    <small>
+      © 2026 Mente Sana 3.1 · Información educativa.
+    </small>
+
+  </footer>
+
+
+  <!-- =====================================
+       MASCOTA FLOTANTE
+  ====================================== -->
+
+  <div class="puppy-assistant">
+
+    <div class="puppy-bubble" id="puppyBubble" hidden>
+
+      <button
+        class="puppy-close"
+        id="puppyClose"
+        type="button"
+        aria-label="Cerrar">
+        ×
+      </button>
+
+      <p id="puppyMessage" aria-live="polite"></p>
+
+    </div>
+
+
+    <button
+      class="puppy-assistant-button"
+      id="puppyAssistant"
+      type="button"
+      aria-label="Hablar con la mascota"
+      aria-expanded="false">
+
+      <img src="perrito.png" alt="">
+
+      <span>♥</span>
+
+    </button>
+
+  </div>
+
+</body>
+</html>
